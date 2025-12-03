@@ -1,0 +1,3 @@
+[submodule "main_controller"]
+	path = main_controller
+	url = https://github.com/TurnOnMind/ESP32-C6-SmartHome-Hub.git
