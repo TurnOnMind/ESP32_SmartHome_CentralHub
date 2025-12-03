@@ -1,0 +1,40 @@
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Documentation
+docs/
+
+# Tests and Test Tools
+tests/
+test_assistant/
+zigbee_tester/
+
+# Scripts and Build Tools
+scripts/
+setup_env.sh
+Makefile
